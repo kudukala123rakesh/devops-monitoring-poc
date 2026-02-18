@@ -1,0 +1,5 @@
+aws_region      = "ap-south-1"
+instance_type   = "t3.micro"
+ami_id = "ami-0e1d06225679bc1c5"
+key_name        = "devops-poc-key"
+public_key_path = "/home/kudukala/.ssh/id_rsa.pub"
