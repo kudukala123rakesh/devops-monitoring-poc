@@ -4,8 +4,9 @@
 *.tfstate.*
 crash.log
 
-# SSH keys
-*.pem
-*.key
-id_rsa*
+# Terraform lock backup
+.terraform.lock.hcl
+
+# Optional
+*.log
 
